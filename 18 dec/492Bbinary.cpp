@@ -27,3 +27,7 @@ int main(){
 
 
 }
+
+
+// this is acually very interesting how binary serach integrated here .... I
+// i was really very very amazed to see this 
